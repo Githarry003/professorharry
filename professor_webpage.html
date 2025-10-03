@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Sarah Mitchell - Computer Science Professor</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            color: white;
+            padding: 2rem 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: #1e3a8a;
+            border: 4px solid white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .header-text h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .header-text p {
+            font-size: 1.2rem;
+            opacity: 0.95;
+        }
+
+        nav {
+            background-color: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        nav ul li {
+            margin-right: 2rem;
+        }
+
+        nav ul li a {
+            display: block;
+            padding: 1rem 0;
+            color: #1e3a8a;
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #3b82f6;
+            border-bottom-color: #3b82f6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        .content {
+            background: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #1e3a8a;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #3b82f6;
+        }
+
+        h3 {
+            color: #1e3a8a;
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .publication {
+            margin-bottom: 1.5rem;
+            padding-left: 1rem;
+            border-left: 3px solid #3b82f6;
+        }
+
+        .publication-title {
+            font-weight: bold;
+            color: #1e3a8a;
+        }
+
+        .publication-authors {
+            font-style: italic;
+            color: #666;
+        }
+
+        .publication-venue {
+            color: #555;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .contact-item {
+            padding: 1rem;
+            background: #f8fafc;
+            border-radius: 6px;
+            border-left: 4px solid #3b82f6;
+        }
+
+        .contact-item strong {
+            color: #1e3a8a;
+        }
+
+        .research-interests {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        .tag {
+            background: #dbeafe;
+            color: #1e3a8a;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            background: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 768px) {
+            .header-content {
+                text-align: center;
+                justify-content: center;
+            }
+
+            .header-text h1 {
+                font-size: 2rem;
+            }
+
+            nav ul {
+                flex-direction: column;
+            }
+
+            nav ul li {
+                margin-right: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="profile-img">SM</div>
+            <div class="header-text">
+                <h1>Dr. Sarah Mitchell</h1>
+                <p>Associate Professor of Computer Science</p>
+                <p>University of Technology</p>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#research">Research</a></li>
+            <li><a href="#publications">Publications</a></li>
+            <li><a href="#teaching">Teaching</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <section id="about" class="content">
+            <h2>About Me</h2>
+            <p>Welcome! I am an Associate Professor in the Department of Computer Science at the University of Technology. My research focuses on machine learning, artificial intelligence, and their applications in real-world systems.</p>
+            <p>I received my Ph.D. in Computer Science from the Institute of Advanced Computing in 2015, and have since published over 40 peer-reviewed papers in top-tier conferences and journals. I am passionate about bridging the gap between theoretical research and practical applications, particularly in the areas of deep learning and computer vision.</p>
+            
+            <h3>Research Interests</h3>
+            <div class="research-interests">
+                <span class="tag">Machine Learning</span>
+                <span class="tag">Deep Learning</span>
+                <span class="tag">Computer Vision</span>
+                <span class="tag">Natural Language Processing</span>
+                <span class="tag">AI Ethics</span>
+            </div>
+        </section>
+
+        <section id="research" class="content">
+            <h2>Research</h2>
+            <p>My research group works on developing novel machine learning algorithms and applying them to solve challenging problems in various domains. Current projects include:</p>
+            
+            <h3>Current Projects</h3>
+            <ul style="margin-left: 2rem; margin-top: 1rem;">
+                <li><strong>Explainable AI Systems:</strong> Developing methods to make deep learning models more interpretable and trustworthy.</li>
+                <li><strong>Medical Image Analysis:</strong> Applying computer vision techniques to assist in disease diagnosis and treatment planning.</li>
+                <li><strong>Efficient Neural Networks:</strong> Creating lightweight models for deployment on edge devices and mobile platforms.</li>
+                <li><strong>Fairness in AI:</strong> Investigating and mitigating bias in machine learning systems.</li>
+            </ul>
+            
+            <h3>Funding</h3>
+            <p style="margin-top: 1rem;">Our research is supported by grants from the National Science Foundation (NSF), National Institutes of Health (NIH), and industry partners including Google and Microsoft.</p>
+        </section>
+
+        <section id="publications" class="content">
+            <h2>Selected Publications</h2>
+            
+            <div class="publication">
+                <div class="publication-title">Towards Interpretable Deep Learning: A Comprehensive Survey of Explainability Methods</div>
+                <div class="publication-authors">Sarah Mitchell, John Anderson, Maria Garcia</div>
+                <div class="publication-venue">Journal of Artificial Intelligence Research, 2024</div>
+            </div>
+
+            <div class="publication">
+                <div class="publication-title">EfficientMed: Lightweight Neural Networks for Medical Image Classification</div>
+                <div class="publication-authors">Sarah Mitchell, Robert Chen, Emily White</div>
+                <div class="publication-venue">International Conference on Medical Image Computing (MICCAI), 2023</div>
+            </div>
+
+            <div class="publication">
+                <div class="publication-title">Fairness-Aware Learning: A Survey of Bias Mitigation Techniques</div>
+                <div class="publication-authors">Sarah Mitchell, David Kim</div>
+                <div class="publication-venue">ACM Computing Surveys, 2023</div>
+            </div>
+
+            <div class="publication">
+                <div class="publication-title">Attention Mechanisms in Deep Learning: Theory and Applications</div>
+                <div class="publication-authors">Sarah Mitchell, Lisa Johnson, Michael Brown</div>
+                <div class="publication-venue">Neural Information Processing Systems (NeurIPS), 2022</div>
+            </div>
+
+            <div class="publication">
+                <div class="publication-title">Transfer Learning for Low-Resource Medical Imaging Tasks</div>
+                <div class="publication-authors">Sarah Mitchell, James Wilson</div>
+                <div class="publication-venue">IEEE Transactions on Medical Imaging, 2022</div>
+            </div>
+        </section>
+
+        <section id="teaching" class="content">
+            <h2>Teaching</h2>
+            
+            <h3>Current Courses (Fall 2025)</h3>
+            <ul style="margin-left: 2rem; margin-top: 1rem;">
+                <li><strong>CS 401: Introduction to Machine Learning</strong> - Undergraduate core course covering fundamental ML algorithms and applications</li>
+                <li><strong>CS 620: Advanced Deep Learning</strong> - Graduate seminar on state-of-the-art deep learning architectures and techniques</li>
+            </ul>
+
+            <h3>Previous Courses</h3>
+            <ul style="margin-left: 2rem; margin-top: 1rem;">
+                <li>CS 301: Data Structures and Algorithms</li>
+                <li>CS 505: Computer Vision</li>
+                <li>CS 610: Natural Language Processing</li>
+                <li>CS 699: Special Topics in AI Ethics</li>
+            </ul>
+
+            <h3>Advising</h3>
+            <p style="margin-top: 1rem;">I am currently advising 5 Ph.D. students and 3 Master's students. I am always looking for motivated students interested in machine learning research. If you're interested in joining my group, please send me an email with your CV and research interests.</p>
+        </section>
+
+        <section id="contact" class="content">
+            <h2>Contact Information</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <strong>Email:</strong><br>
+                    sarah.mitchell@university.edu
+                </div>
+                <div class="contact-item">
+                    <strong>Office:</strong><br>
+                    Room 342, Computer Science Building<br>
+                    University of Technology
+                </div>
+                <div class="contact-item">
+                    <strong>Office Hours:</strong><br>
+                    Tuesday & Thursday<br>
+                    2:00 PM - 4:00 PM<br>
+                    (or by appointment)
+                </div>
+                <div class="contact-item">
+                    <strong>Links:</strong><br>
+                    <a href="#" style="color: #3b82f6;">Google Scholar</a><br>
+                    <a href="#" style="color: #3b82f6;">GitHub</a><br>
+                    <a href="#" style="color: #3b82f6;">LinkedIn</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Dr. Sarah Mitchell. All rights reserved.</p>
+        <p>Last updated: October 2025</p>
+    </footer>
+</body>
+</html>
